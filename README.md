@@ -9,7 +9,7 @@
 
 - 📫 How to reach me **joshiyogita167@gmail.com**
 
-- 📄 Know about my experiences [https://drive.google.com/drive/u/0/home](https://drive.google.com/drive/u/0/home)
+- 📄 Know about my experiences [https://drive.google.com/file/d/10ZldPRDuovu3eM2rW4YdMt5jL4CZcpAi/view?usp=sharing](https://drive.google.com/file/d/10ZldPRDuovu3eM2rW4YdMt5jL4CZcpAi/view?usp=sharing)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
